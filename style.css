@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff;
+}
+
+
+.topbar {
+    width: 100px;
+    width: 1500px;
+    background: #111;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-items: first baseline;
+    padding: 12px 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu a {
+    margin: 0 15px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #fff;
+}
+
+.right select {
+    padding: 5px;
+    margin-right: 10px;
+}
+
+.play-btn {
+    background: #ffe600;
+    border: none;
+    padding: 8px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.hero {
+    position: relative;
+    width:150%;
+    height:800px; 
+    justify-content: baseline;
+    overflow: hidden;
+}
+
+.hero .bg {
+    width: 600%;
+    height: 600%;
+    object-fit: cover;
+}
+
+.buttons {
+    position: absolute;
+    top: 50%;
+    left: 15%;
+    transform: translateY(-50%);
+    display: flex;
+    gap: 20px;
+}
+
+.pc, .console {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.pc {
+    background: yellow;
+}
+
+.console {
+    background: black;
+    color: white;
+}
+
+.banner {
+    position: absolute;
+    bottom: 20%;
+    left: 15%;
+    background: rgba(255, 140, 0, 0.6);
+    padding: 15px 40px;
+    font-size: 22px;
+    font-weight: bold;
+}
